@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "410978753121",
+    "project_id": "flutter-chat-task2-n",
+    "storage_bucket": "flutter-chat-task2-n.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:410978753121:android:e615ec8b57bf4995416820",
+        "android_client_info": {
+          "package_name": "com.example.flutter_social"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYDVGnirB2VuTk-9dSOOUqvJWyYoYLSws"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
